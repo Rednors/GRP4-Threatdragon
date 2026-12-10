@@ -949,6 +949,108 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "weryfikacja hasła",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "weryfikacja hasła"
+            ],
+            "id": "9b9dda8b-822a-4d9f-bbe9-090d6c5391dc",
+            "source": {
+              "x": 1000,
+              "y": 510
+            },
+            "target": {
+              "cell": "e5dfee43-b115-4983-ba0e-2f477be87849",
+              "port": "c83ffed0-c13e-4758-b278-6032c8ff20d1"
+            },
+            "vertices": [
+              {
+                "x": 1440,
+                "y": 460
+              },
+              {
+                "x": 1480,
+                "y": 130
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "21aa7f54-7a06-4eff-ae23-072748e1776f",
+            "source": {
+              "x": 1160,
+              "y": 165
+            },
+            "target": {
+              "x": 1260,
+              "y": 265
+            }
+          },
+          {
             "position": {
               "x": 840,
               "y": 450
@@ -1270,6 +1372,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 15,
             "ports": {
               "groups": {
                 "top": {
@@ -1353,7 +1456,6 @@
               ]
             },
             "id": "e5dfee43-b115-4983-ba0e-2f477be87849",
-            "zIndex": 15,
             "data": {
               "type": "tm.Store",
               "name": "serwer restetu hasła",
@@ -1391,6 +1493,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 16,
             "ports": {
               "groups": {
                 "top": {
@@ -1474,7 +1577,6 @@
               ]
             },
             "id": "54119bbf-78b6-409c-b034-5129035bcf20",
-            "zIndex": 16,
             "data": {
               "type": "tm.Process",
               "name": "token autoryzacji",
